@@ -21,7 +21,7 @@ Three files are used (not included in this repository due to GitHub's 100 MB fil
 | `previous_application.csv` | Clients' previous loan applications with `NAME_CONTRACT_STATUS` (Approved / Cancelled / Refused / Unused offer) |
 | `columns_description.csv` | Data dictionary describing all columns |
 
-**Download:** [Kaggle — Credit EDA Case Study data](https://www.kaggle.com/) *(add your exact dataset link here)*
+**Download:** [Kaggle — Credit EDA Case Study data](https://www.kaggle.com/) *(https://www.kaggle.com/datasets/kailaswadje/dataset)*
 
 ## Methodology
 
